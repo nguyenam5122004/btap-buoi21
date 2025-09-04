@@ -1,0 +1,25 @@
+﻿@inherits LayoutComponentBase
+
+<div class="d-flex" id="wrapper">
+    <!-- Sidebar -->
+    <div class="border-end bg-primary text-white min-vh-100" id="sidebar-wrapper" style="min-width: 250px;">
+        <div class="sidebar-heading text-center py-4">
+            <img src="https://i.pravatar.cc?u=17" class="rounded-circle mb-2" style="width:120px;" />
+            <h4 class="mb-0">Clarence Taylor</h4>
+            <div class="small">Web Developer</div>
+        </div>
+        <div class="list-group list-group-flush">
+            <NavLink href="about" class="list-group-item list-group-item-action bg-primary text-white">About</NavLink>
+            <NavLink href="experience" class="list-group-item list-group-item-action bg-primary text-white">Experience</NavLink>
+            <NavLink href="education" class="list-group-item list-group-item-action bg-primary text-white">Education</NavLink>
+            <NavLink href="skills" class="list-group-item list-group-item-action bg-primary text-white">Skills</NavLink>
+            <NavLink href="interests" class="list-group-item list-group-item-action bg-primary text-white">Interests</NavLink>
+            <NavLink href="awards" class="list-group-item list-group-item-action bg-primary text-white">Awards</NavLink>
+        </div>
+    </div>
+
+    <!-- Page content -->
+    <div id="page-content-wrapper" class="p-5 w-100">
+        @Body
+    </div>
+</div>
